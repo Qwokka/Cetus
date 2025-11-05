@@ -18,7 +18,7 @@
         }
     ],
     "permissions": ["activeTab", "storage"],
-    "content_security_policy": "default-src 'self'; style-src 'unsafe-inline';",
+    "content_security_policy": "default-src 'self'; connect-src 'self' ws://127.0.0.1:17375; style-src 'unsafe-inline';",
     "web_accessible_resources": [
         "content/cetus.js",
         "content/init.js",
